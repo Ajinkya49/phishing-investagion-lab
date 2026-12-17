@@ -1,0 +1,21 @@
+{
+    "source_email": "emails/sample_ioc_email.eml",
+    "urls": [
+        "https://login.example.test/verify"
+    ],
+    "domains": [
+        "login.example.test"
+    ],
+    "ip_addresses": [
+        "192.0.2.10"
+    ],
+    "hashes": {
+        "MD5": [
+            "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ],
+        "SHA1": [],
+        "SHA256": [
+            "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+    }
+}

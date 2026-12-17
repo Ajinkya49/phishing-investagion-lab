@@ -1,0 +1,21 @@
+
+From: IT Support <support@example.test>
+To: employee@example.test
+Reply-To: attacker@example.test
+Subject: Urgent: Verify Your Account
+Date: Tue, 16 Dec 2025 10:30:00 +0000
+Authentication-Results: mx.example.test; spf=fail; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Dear Employee,
+
+Your account requires immediate verification.
+
+Please review your account at:
+https://login.example.test/verify
+
+Failure to verify may result in account suspension.
+
+Regards,
+IT Support Team

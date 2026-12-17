@@ -1,0 +1,31 @@
+
+From: security@example.test
+To: analyst@example.test
+Subject: Suspicious email - IOC investigation
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Hello Security Team,
+
+Please investigate the following suspicious indicators
+reported in a fictional email investigation.
+
+Suspicious URL:
+https://login.example.test/verify
+
+Observed IP address:
+192.0.2.10
+
+Observed domain:
+login.example.test
+
+Attachment SHA256:
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+
+Attachment MD5:
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+
+Please investigate these indicators.
+
+Regards,
+Security Team

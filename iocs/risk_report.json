@@ -1,0 +1,6 @@
+{
+    "risk_score": 0,
+    "risk_level": "LOW",
+    "findings": [],
+    "note": "Training heuristic only. Missing intelligence is not evidence of safety."
+}

@@ -1,0 +1,84 @@
+{
+    "target": "steamunlocked.org",
+    "investigation_time": "2026-12-16T02:10:58.766438-05:00",
+    "virustotal": {
+        "reputation": 0,
+        "analysis_stats": {
+            "malicious": 0,
+            "suspicious": 1,
+            "undetected": 35,
+            "harmless": 56,
+            "timeout": 0
+        },
+        "malicious": 0,
+        "suspicious": 1,
+        "harmless": 56,
+        "undetected": 35,
+        "categories": {
+            "alphaMountain.ai": "Games, Scam/Illegal/Unethical, Suspicious (alphaMountain.ai)",
+            "Sophos": "games",
+            "Forcepoint ThreatSeeker": "service and philanthropic organizations",
+            "Google": "gaming"
+        },
+        "last_analysis_date": 1797320568
+    },
+    "whois": {
+        "registrar": "NameCheap, Inc.",
+        "creation_date": "2018-06-04 04:07:42+00:00",
+        "expiration_date": "2031-06-04 04:07:42+00:00",
+        "updated_date": "2026-08-12 06:00:15+00:00",
+        "name_servers": "['imani.ns.cloudflare.com', 'valentin.ns.cloudflare.com']",
+        "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+        "emails": "abuse@namecheap.com"
+    },
+    "dns": {
+        "A": [
+            "172.67.74.83",
+            "104.26.15.4",
+            "104.26.14.4"
+        ],
+        "AAAA": [
+            "2606:4700:20::ac43:4a53",
+            "2606:4700:20::681a:f04",
+            "2606:4700:20::681a:e04"
+        ],
+        "MX": [],
+        "NS": [
+            "valentin.ns.cloudflare.com.",
+            "imani.ns.cloudflare.com."
+        ],
+        "TXT": [
+            "\"google-site-verification=1IEHPqopVhdQ-md7bv3UKr9s5pwrcRM76AE5JNi1EBs\""
+        ],
+        "CAA": []
+    },
+    "ssl": {
+        "subject": "((('commonName', 'steamunlocked.org'),),)",
+        "issuer": "((('countryName', 'US'),), (('organizationName', 'Google Trust Services'),), (('commonName', 'WE1'),))",
+        "valid_from": "Nov  5 04:51:50 2026 GMT",
+        "valid_until": "Feb  3 05:51:39 2027 GMT",
+        "subject_alt_names": [
+            "steamunlocked.org",
+            "*.steamunlocked.org"
+        ]
+    },
+    "http": {
+        "http": {
+            "status_code": 200,
+            "final_url": "https://steamunlocked.org/",
+            "redirects": [
+                "http://steamunlocked.org/"
+            ],
+            "server": "cloudflare",
+            "content_type": "text/html; charset=utf-8"
+        },
+        "https": {
+            "status_code": 200,
+            "final_url": "https://steamunlocked.org/",
+            "redirects": [],
+            "server": "cloudflare",
+            "content_type": "text/html; charset=utf-8"
+        }
+    },
+    "assessment": "CAUTION - Suspicious detections reported"
+}

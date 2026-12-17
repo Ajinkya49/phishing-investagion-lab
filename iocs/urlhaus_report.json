@@ -1,0 +1,8 @@
+{
+    "investigated_url": "https://example.com/",
+    "source": "URLhaus",
+    "query_status": "no_results",
+    "api_response": {
+        "query_status": "no_results"
+    }
+}

@@ -1,0 +1,80 @@
+{
+    "target": "ankergames.net",
+    "investigation_time": "2026-12-16T02:33:31.518035-05:00",
+    "virustotal": {
+        "error": "VT_API_KEY environment variable is missing"
+    },
+    "whois": {
+        "registrar": "NameCheap, Inc.",
+        "creation_date": "2024-09-23 16:03:02+00:00",
+        "expiration_date": "2029-09-23 16:03:02+00:00",
+        "updated_date": "2026-10-01 11:46:06+00:00",
+        "name_servers": "['ALLA.NS.CLOUDFLARE.COM', 'SONNY.NS.CLOUDFLARE.COM']",
+        "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+        "emails": "abuse@namecheap.com"
+    },
+    "dns": {
+        "A": [
+            "104.26.1.43",
+            "104.26.0.43",
+            "172.67.69.50"
+        ],
+        "AAAA": [
+            "2606:4700:20::681a:12b",
+            "2606:4700:20::ac43:4532",
+            "2606:4700:20::681a:2b"
+        ],
+        "MX": [
+            "10 mail.ssdeliverynet.uk."
+        ],
+        "NS": [
+            "alla.ns.cloudflare.com.",
+            "sonny.ns.cloudflare.com."
+        ],
+        "TXT": [
+            "\"google-site-verification=mSca72gW4Tnbta1fSvuaX9x3buOYcvPY-3X9K9mAQsk\"",
+            "\"v=spf1 mx a include:mail.ssdeliverynet.uk -all\""
+        ],
+        "CAA": [
+            "0 issue \"letsencrypt.org\"",
+            "0 issuewild \"ssl.com\"",
+            "0 issuewild \"digicert.com; cansignhttpexchanges=yes\"",
+            "0 issue \"comodoca.com\"",
+            "0 issue \"pki.goog; cansignhttpexchanges=yes\"",
+            "0 issuewild \"letsencrypt.org\"",
+            "0 issue \"ssl.com\"",
+            "0 issue \"digicert.com; cansignhttpexchanges=yes\"",
+            "0 issuewild \"pki.goog; cansignhttpexchanges=yes\"",
+            "0 issuewild \"comodoca.com\""
+        ]
+    },
+    "ssl": {
+        "subject": "((('commonName', 'ankergames.net'),),)",
+        "issuer": "((('countryName', 'US'),), (('organizationName', 'Google Trust Services'),), (('commonName', 'WE1'),))",
+        "valid_from": "Oct 25 11:25:22 2026 GMT",
+        "valid_until": "Jan 23 12:25:13 2027 GMT",
+        "subject_alt_names": [
+            "ankergames.net",
+            "*.ankergames.net"
+        ]
+    },
+    "http": {
+        "http": {
+            "status_code": 200,
+            "final_url": "https://ankergames.net/",
+            "redirects": [
+                "http://ankergames.net/"
+            ],
+            "server": "cloudflare",
+            "content_type": "text/html; charset=utf-8"
+        },
+        "https": {
+            "status_code": 200,
+            "final_url": "https://ankergames.net/",
+            "redirects": [],
+            "server": "cloudflare",
+            "content_type": "text/html; charset=utf-8"
+        }
+    },
+    "assessment": "INCONCLUSIVE - VirusTotal data unavailable"
+}

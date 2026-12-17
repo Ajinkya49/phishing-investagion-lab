@@ -1,0 +1,86 @@
+{
+    "target": "fitgirl-repacks.site",
+    "investigation_time": "2026-12-16T02:18:30.611392-05:00",
+    "virustotal": {
+        "reputation": 24,
+        "analysis_stats": {
+            "malicious": 1,
+            "suspicious": 1,
+            "undetected": 35,
+            "harmless": 55,
+            "timeout": 0
+        },
+        "malicious": 1,
+        "suspicious": 1,
+        "harmless": 55,
+        "undetected": 35,
+        "categories": {
+            "alphaMountain.ai": "Games, Piracy/Plagiarism (alphaMountain.ai)",
+            "BitDefender": "filesharing",
+            "Sophos": "games",
+            "Forcepoint ThreatSeeker": "hacking",
+            "Google": "downloads_and_sharing"
+        },
+        "last_analysis_date": 1797347633
+    },
+    "whois": {
+        "registrar": "TUCOWS.COM, CO.",
+        "creation_date": "2016-09-01 16:43:23+00:00",
+        "expiration_date": "2027-09-01 23:59:59+00:00",
+        "updated_date": "[datetime.datetime(2026, 8, 4, 18, 5, 14, 700000, tzinfo=tzoffset('UTC', 0)), datetime.datetime(2026, 6, 2, 18, 51, 40, tzinfo=datetime.timezone.utc)]",
+        "name_servers": "['ns1.terradns.org', 'ns2.terradns.org']",
+        "status": "['clientTransferProhibited https://icann.org/epp#clientTransferProhibited', 'clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited']",
+        "emails": "domainabuse@tucows.com"
+    },
+    "dns": {
+        "A": [
+            "190.115.31.179"
+        ],
+        "AAAA": [],
+        "MX": [
+            "10 cadiamail.org."
+        ],
+        "NS": [
+            "ns2.terradns.org.",
+            "ns1.terradns.org."
+        ],
+        "TXT": [
+            "\"v=spf1 mx -all\""
+        ],
+        "CAA": [
+            "0 iodef \"caa@fitgirl-repacks.site\"",
+            "0 issuewild \";\"",
+            "0 issue \"letsencrypt.org\""
+        ]
+    },
+    "ssl": {
+        "subject": "((('commonName', 'fitgirl-repacks.site'),),)",
+        "issuer": "((('countryName', 'US'),), (('organizationName', \"Let's Encrypt\"),), (('commonName', 'YR1'),))",
+        "valid_from": "Nov 10 05:22:09 2026 GMT",
+        "valid_until": "Feb  8 05:22:08 2027 GMT",
+        "subject_alt_names": [
+            "fitgirl-repacks.site",
+            "paste.fitgirl-repacks.site",
+            "www.fitgirl-repacks.site"
+        ]
+    },
+    "http": {
+        "http": {
+            "status_code": 200,
+            "final_url": "https://fitgirl-repacks.site/",
+            "redirects": [
+                "http://fitgirl-repacks.site/"
+            ],
+            "server": "ddos-guard",
+            "content_type": "text/html; charset=UTF-8"
+        },
+        "https": {
+            "status_code": 200,
+            "final_url": "https://fitgirl-repacks.site/",
+            "redirects": [],
+            "server": "ddos-guard",
+            "content_type": "text/html; charset=UTF-8"
+        }
+    },
+    "assessment": "WARNING - Malicious detections reported"
+}
